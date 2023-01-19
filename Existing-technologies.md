@@ -1,4 +1,12 @@
-## Cryptographic constructions
+## Cryptography
+
+- AES-GCM
+- SHA-3
+- For pre-quantum cryptography, ed25519/x25519
+- SPHINCS (public key signatures)
+- SIDH (post-quantum PFS; perfect forward secrecy)
+
+## Constructions
 
 - [cryptographic ratchet](https://gitlab.matrix.org/matrix-org/olm/blob/master/docs/megolm.md)
 
