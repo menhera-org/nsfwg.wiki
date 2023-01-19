@@ -5,6 +5,7 @@
 - For pre-quantum cryptography, ed25519/x25519
 - SPHINCS (public key signatures)
 - SIDH (post-quantum PFS; perfect forward secrecy)
+- Argon2 (password hashing)
 
 ## Constructions
 
