@@ -25,4 +25,4 @@ Given two events on the system, namely A and B, the system returns any of the fo
 - `0` (A and B are causualy independent)
 - `1` (B is before A)
 
-This is conceptually determined by a light cone. However, the speed of communication is slower than the light.
+This is conceptually determined by a light cone. However, the speed of communication/computation is slower than the light.
