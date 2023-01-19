@@ -32,3 +32,5 @@ Given two events on the system, namely A and B, the system returns any of the fo
 - `1` (B is before A)
 
 This is conceptually determined by a light cone. However, the speed of communication/computation is slower than the light.
+
+Causuality is recorded by Bloom clock in a probablisitic manner.
