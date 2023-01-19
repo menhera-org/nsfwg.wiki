@@ -7,7 +7,7 @@
 - SIDH (post-quantum PFS; perfect forward secrecy)
 - Argon2 (password hashing)
 
-## Constructions
+### Constructions
 
 - [cryptographic ratchet](https://gitlab.matrix.org/matrix-org/olm/blob/master/docs/megolm.md)
 
