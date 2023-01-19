@@ -15,6 +15,12 @@ A social media framework is **physics-secure** if and only if all of the folowin
 1. It has a **quantum-safety** attribute. (Crypto not broken by quantum computers)
 1. It has a **relativity-safety** attribute. (Relativistic conditions do not harm the integrity of system)
 
+### Quantum safety
+
+The symmetric cryptography we use in the systems will be quantum-safe.
+
+We need to adopt quantum-safe public-key cryptography primitives.
+
 ### Relativity safety
 
 Events are recorded by causuality of them.
